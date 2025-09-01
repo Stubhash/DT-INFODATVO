@@ -4,7 +4,8 @@ Data Share Advisor is a GPT-powered assistant that helps organizations, research
 ---
 
 ## Overview
-Data sharing is a **socio-technical challenge**:  
+Data sharing is a **socio-technical challenge**:
+We described data sharing by the following Video: https://www.youtube.com/watch?v=tO4dikeJwDk  
 - **Providers** want to protect their assets.  
 - **Consumers** want to maximize value.  
 - **Trustees** mediate between the two.  
