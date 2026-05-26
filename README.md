@@ -8,19 +8,33 @@ A research project on enabling trustworthy inter-organizational data sharing thr
 - **Principal Investigators:** Dr. Dimitri Petrik, Prof. Dr. Georg Herzwurm
 - **Funding context:** Stärkung der Datentreuhänderschaft in Deutschland (Data Governance Act / Data Act)
 - **Funded by:** German Federal Ministry of Education and Research (BMBF) via the European Union — NextGenerationEU
-- **Project page:** [ferdinand-steinbeis-institut.de/case_study/infodatvo](https://ferdinand-steinbeis-institut.de/case_study/infodatvo/)
+- **Research area:** *Advanced Manufacturing* (Chair of Information Systems II / Department VIII, Universität Stuttgart)
+- **Project pages:**
+  - FSTI: [ferdinand-steinbeis-institut.de/case_study/infodatvo](https://ferdinand-steinbeis-institut.de/case_study/infodatvo/)
+  - WI II, Universität Stuttgart: [bwi.uni-stuttgart.de/.../infodatvo](https://www.bwi.uni-stuttgart.de/abt8/forschung/forschungsbereich-advanced-manufacturing-/infodatvo/)
 
 ---
 
 ## Motivation
 
-Cross-organizational data sharing is widely seen as a lever for innovation, but in practice it is hampered by uncertainty: data providers struggle to describe what they hold and how sensitive it is, data consumers cannot articulate their needs precisely, and data trustees lack methodical tools to match offer and demand. DT-INFODATVO addresses this gap by treating data sharing as a **socio-technical challenge** between:
+Cross-organizational data sharing is widely seen as a lever for innovation, but in practice many companies hesitate to share data despite the potential for value creation. The Chair of Information Systems II (Universität Stuttgart) frames the barriers as:
+
+- **Unclear legal frameworks** around the use of shared data
+- **Uncertainty about how to protect sensitive and competitively relevant data**
+- **Difficulty assessing the benefits of data exchange** against its risks
+- **A lack of standardized criteria** for uniformly characterizing data — leaving providers, consumers, and trustees without a common language
+
+DT-INFODATVO treats data sharing as a **socio-technical challenge** between three roles:
 
 - **Providers** — who need to protect their assets
 - **Consumers** — who want to maximize value from external data
 - **Trustees / Data Intermediaries** — who mediate between the two
 
-The project delivers a methodological foundation that makes the criticality, protection needs, and exchange potential of data assets explicit and assessable.
+The project delivers a methodological foundation that makes the criticality, protection needs, and exchange potential of data assets explicit and assessable — enabling a systematic evaluation of data along key dimensions such as **protection need, value, and risk**.
+
+### Project objective (per WI II, Universität Stuttgart)
+
+> Develop a concept for assessing and characterizing data assets that enables organizations to evaluate data value, associated risks, and protection requirements, supports data-driven projects in data ecosystems and Data Spaces, and facilitates safer and more transparent inter-organizational data sharing.
 
 ---
 
@@ -125,6 +139,17 @@ The concept feeds directly into FSTI's ongoing data-cooperation projects and int
 
 ## Contact
 
-Ferdinand-Steinbeis-Institut (FSTI)
-Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
-Principal Investigators: Dr. Dimitri Petrik · Prof. Dr. Georg Herzwurm
+**Consortium**
+Ferdinand-Steinbeis-Institut (FSTI) · Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
+
+**Principal Investigators**
+Dr. Dimitri Petrik · Prof. Dr. Georg Herzwurm
+
+**Project lead (WI II, Universität Stuttgart)**
+Dr. Dimitri Petrik
+
+**Working-level contact (WI II)**
+Kim Stuber, M.Sc. — Academic Research Associate & Doctoral Candidate · +49 711 685 84479
+
+**Working-level contact (FSTI)**
+Maximilian Werling — maximilian.werling@ferdinand-steinbeis-institut.de
