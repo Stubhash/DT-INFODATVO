@@ -91,7 +91,6 @@ To make the research artifacts usable in practice, the project produced the **Da
 
 ## Partners and Network
 
-- **Associated industry partners:** Siemens AG, Knorr-Bremse, altaSigm GmbH, Riskcona Consulting GmbH, KLW Karl Lutz GmbH & Co. KG
 - **International research partner:** VTT Technical Research Centre of Finland
 - **Transfer base:** approx. 30 Micro-Testbed projects at FSTI with SMEs across multiple industries
 
