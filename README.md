@@ -5,8 +5,6 @@ A research project on enabling trustworthy inter-organizational data sharing thr
 
 - **Duration:** 15 October 2023 – 31 December 2025
 - **Consortium:** Ferdinand-Steinbeis-Institut (FSTI) · Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
-- **Principal Investigators:** Dr. Dimitri Petrik, Prof. Dr. Georg Herzwurm
-- **Funding context:** Stärkung der Datentreuhänderschaft in Deutschland (Data Governance Act / Data Act)
 
 ---
 
@@ -87,12 +85,6 @@ To make the research artifacts usable in practice, the project produced the **Da
 - SIG-ICIS Pre-ICIS Workshop presentation
 - Professional explainer film for a broader audience
 
----
-
-## Partners and Network
-
-- **International research partner:** VTT Technical Research Centre of Finland
-- **Transfer base:** approx. 30 Micro-Testbed projects at FSTI with SMEs across multiple industries
 
 ---
 
@@ -104,14 +96,6 @@ The concept feeds directly into FSTI's ongoing data-cooperation projects and int
 - Operationalizing the protection-needs method through AI-assisted decision support.
 - Algorithmic implementation of the matching approach and evaluation in real data-trustee environments.
 - Development of a software-based Data Sharing Advisor as a follow-up project.
-
----
-
-## Limitations
-
-- Meaningful analysis requires actual dataset excerpts or detailed use-case descriptions.
-- Designed for iterative dialogue with providers, consumers, and trustees — not one-shot queries.
-- Does **not** replace legal or regulatory review of data-sharing agreements.
 
 ---
 
