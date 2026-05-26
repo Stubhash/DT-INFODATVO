@@ -4,13 +4,14 @@
 A research project on enabling trustworthy inter-organizational data sharing through structured characterization and protection-needs assessment of data assets.
 
 - **Duration:** 15 October 2023 – 31 December 2025
+- **Funding:** Federal Ministry of Education and Research (BMBF), grant number **16DTM238A**
 - **Consortium:** Ferdinand-Steinbeis-Institut (FSTI) · Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
 
 ---
 
 ## Motivation
 
-Cross-organizational data sharing is widely seen as a lever for innovation, but in practice it is hampered by uncertainty: data providers struggle to describe what they hold and how sensitive it is, data consumers cannot articulate their needs precisely, and data trustees lack methodical tools to match offer and demand. DT-INFODATVO addresses this gap by treating data sharing as a **socio-technical challenge** between:
+Cross-organizational data sharing is widely seen as a lever for innovation, but in practice it is hampered by uncertainty: data providers struggle to describe what they hold and how sensitive it is, data consumers cannot articulate their needs precisely, and data trustees lack methodical tools to match offer and demand. DT-INFODATVO addresses this gap by treating data sharing as a **socio-technical challenge** between three roles:
 
 - **Providers** — who need to protect their assets
 - **Consumers** — who want to maximize value from external data
@@ -41,7 +42,7 @@ The three artifacts were evaluated with companies and data trustees in AP3 and c
 
 | WP | Focus | Period | Milestone |
 |----|-------|--------|-----------|
-| **AP1** | Identification of characteristics (literature & practice initiatives) | Oct 2023 – Mar 2024 | M1: Literature-based concept v0.1 |
+| **AP1** | Identification of characteristics (literature & practice) | Oct 2023 – Mar 2024 | M1: Literature-based concept v0.1 |
 | **AP2** | Concept development through expert interviews | Jan 2024 – Jun 2025 | M2: Practice-oriented concept v1.0 |
 | **AP3** | Evaluation & recommendations for action | May 2025 – Dec 2025 | M3: Evaluated concept v2.0 |
 | **AP4** | Project management & coordination | continuous | — |
@@ -56,6 +57,7 @@ To make the research artifacts usable in practice, the project produced the **Da
 **Explainer video:** [youtube.com/watch?v=tO4dikeJwDk](https://www.youtube.com/watch?v=tO4dikeJwDk)
 
 ### How it works
+
 - **Provider track** — upload a dataset excerpt (CSV/JSON), receive a structured characterization and a protection-needs assessment.
 - **Consumer track** — describe role and use case, receive a structured profile across the dimensions *Data Product*, *Value Creation*, and *Exchange*.
 - **Matching** — alignment is evaluated on semantic and structural fit and reported as a traffic-light classification (**Green / Yellow / Red**) with an explicit rationale.
@@ -63,34 +65,35 @@ To make the research artifacts usable in practice, the project produced the **Da
 
 ---
 
-## Publications
+## Publications (APA 7th)
 
 ### Peer-reviewed international conferences
 
-- Werling, M., Stuber, K., Petrik, D., Lachenmaier, J. F., & Herzwurm, G. (2024).
-  *Enabling Inter-Organizational Data Sharing: Towards a Method for Assessing Data Assets.*
-  In: Proceedings of the 15th International Conference on Software Business (**ICSOB 2024**), Utrecht, The Netherlands — Short Paper.
-  DOI: [10.1007/978-3-031-85849-9_8](https://doi.org/10.1007/978-3-031-85849-9_8)
+Werling, M., Stuber, K., Petrik, D., Lachenmaier, J., & Herzwurm, G. (2025). Enabling inter-organizational data sharing: Towards a method for assessing data assets. In E. Papatheocharous, S. Farshidi, S. Jansen, & S. Hyrynsalmi (Eds.), *Software business* (Lecture Notes in Business Information Processing, Vol. 539, pp. 89–96). Springer. https://doi.org/10.1007/978-3-031-85849-9_8
 
-- Werling, M., Stuber, K., Merz, S., Petrik, D., & Lachenmaier, J. F. (2025).
-  *Bridging Boundaries: A Process Model for Assessing Data Assets and Products in Broker-Based Data Sharing Environments.*
-  In: **AMCIS 2025** Proceedings — Full Paper.
-  Available at: [aisel.aisnet.org/amcis2025/data_eco/data_eco/7](https://aisel.aisnet.org/amcis2025/data_eco/data_eco/7/)
+Werling, M., Stuber, K., Merz, S., Petrik, D., & Lachenmaier, J. F. (2025). Bridging boundaries: A process model for assessing data assets and products in broker-based data sharing environments. In *AMCIS 2025 Proceedings* (Paper 7). Association for Information Systems. https://aisel.aisnet.org/amcis2025/data_eco/data_eco/7
 
-### Practice-oriented outlets and transfer formats
+### Workshop contributions
 
-- *BI-Spektrum* — practitioner article on data sharing assessment
-- *Steinbeis Transfer* magazine
-- *Wirtschaft und Management (WuM)* journal
-- SIG-ICIS Pre-ICIS Workshop presentation
-- Professional explainer film for a broader audience
+Lachenmaier, J. F., Werling, M., Stuber, K., Merz, S., & Petrik, D. (2025). *Data Share Advisor: Operationalizing the assessment of data assets through an LLM-based assistant* [Workshop paper]. Pre-ICIS SIGDSA Symposium 2025, Nashville, TN, USA.
 
+### Practice-oriented outlets
+
+Werling, M., Stuber, K., Merz, S., Petrik, D., Lachenmaier, J. F., & Herzwurm, G. (2026). *Strukturierte Bewertung von Datenangeboten und -nachfragen für treuhänderbasiertes Data Sharing* [Practitioner article]. BI-Spektrum, TDWI Germany. (in press)
+
+Lachenmaier, J. F., Werling, M., Stuber, K., Petrik, D., & Herzwurm, G. (2025). *Charakterisierung und Schutzbedarfsbewertung von Daten — Ein Konzept für treuhänderbasiertes Data Sharing* [Practitioner article]. Wirtschaft und Management (WuM). (in press)
+
+Lachenmaier, J. F., Werling, M., Stuber, K., Petrik, D., & Herzwurm, G. (2025). *Datenteilen mit Vertrauen — Wie eine systematische Schutzbedarfsbewertung kooperative Datennutzung ermöglicht* [Transfer article]. Steinbeis Transfer-Magazin. (in press)
+
+### Project film
+
+Ferdinand-Steinbeis-Institut. (2025). *DT-INFODATVO — Konzept zur Charakterisierung und Bewertung des Schutzbedarfs von Daten und Informationen* [Explainer film]. YouTube. https://www.youtube.com/watch?v=tO4dikeJwDk
 
 ---
 
 ## Outlook
 
-The concept feeds directly into FSTI's ongoing data-cooperation projects and into research and teaching at the Chair of Information Systems II at the University of Stuttgart. Follow-up directions include:
+The concept feeds directly into FSTI's ongoing data-cooperation projects (Micro Testbeds) and into research and teaching at the Chair of Information Systems II at the University of Stuttgart. Follow-up directions include:
 
 - Translating the taxonomy into machine-readable formats for integration with data-space architectures such as **Gaia-X** and **IDSA**.
 - Operationalizing the protection-needs method through AI-assisted decision support.
@@ -99,8 +102,6 @@ The concept feeds directly into FSTI's ongoing data-cooperation projects and int
 
 ---
 
-## Contact
+## Acknowledgement
 
-Ferdinand-Steinbeis-Institut (FSTI)
-Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
-Principal Investigators: Dr. Dimitri Petrik · Prof. Dr. Georg Herzwurm
+The project on which this report is based was funded by the Federal Ministry of Education and Research of the Federal Republic of Germany under grant number **16DTM238A**. The responsibility for the content of this publication lies with the authors.
