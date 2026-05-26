@@ -7,6 +7,8 @@ A research project on enabling trustworthy inter-organizational data sharing thr
 - **Consortium:** Ferdinand-Steinbeis-Institut (FSTI) · Lehrstuhl für Wirtschaftsinformatik II, Universität Stuttgart
 - **Principal Investigators:** Dr. Dimitri Petrik, Prof. Dr. Georg Herzwurm
 - **Funding context:** Stärkung der Datentreuhänderschaft in Deutschland (Data Governance Act / Data Act)
+- **Funded by:** German Federal Ministry of Education and Research (BMBF) via the European Union — NextGenerationEU
+- **Project page:** [ferdinand-steinbeis-institut.de/case_study/infodatvo](https://ferdinand-steinbeis-institut.de/case_study/infodatvo/)
 
 ---
 
@@ -79,13 +81,19 @@ To make the research artifacts usable in practice, the project produced the **Da
   In: **AMCIS 2025** Proceedings — Full Paper.
   Available at: [aisel.aisnet.org/amcis2025/data_eco/data_eco/7](https://aisel.aisnet.org/amcis2025/data_eco/data_eco/7/)
 
+### Peer-reviewed practitioner journal
+
+- Petrik, D., Stuber, K., Merz, S., Lachenmaier, J., & Werling, M. (2026).
+  *Teilen statt zögern: Wie strukturierte Datenbewertung Unternehmen den Weg in Datenräume erleichtert.*
+  In: **Wirtschaftsinformatik & Management** (Springer Fachmedien Wiesbaden).
+  DOI: [10.1365/s35764-026-00589-2](https://doi.org/10.1365/s35764-026-00589-2)
+
 ### Practice-oriented outlets and transfer formats
 
-- *BI-Spektrum* — practitioner article on data sharing assessment
-- *Steinbeis Transfer* magazine
-- *Wirtschaft und Management (WuM)* journal
-- SIG-ICIS Pre-ICIS Workshop presentation
-- Professional explainer film for a broader audience
+- Article in **BI-Spektrum** (TDWI e.V.) on structured data assessment for data sharing
+- Article in the **Steinbeis Transfer-Magazin** on the DT-INFODATVO concept and its practical application
+- Presentation and paper at the **Pre-ICIS 2025 SIG Workshop** (Nashville, USA) introducing the Data Share Advisor
+- Professional explainer film for a broader audience: [youtube.com/watch?v=tO4dikeJwDk](https://www.youtube.com/watch?v=tO4dikeJwDk)
 
 ---
 
